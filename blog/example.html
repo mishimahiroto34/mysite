@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ポートフォリオ設計の初手 | Mishi Blog</title>
+    <meta name="description" content="情報設計→ワイヤー→UIまでの最短ルートと、毎日更新へ繋げるコツ。" />
+    <link rel="canonical" href="https://example.com/blog/2025-11-10-portfolio-setup.html" />
+    <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="ポートフォリオ設計の初手" />
+    <meta property="og:description" content="情報設計→ワイヤー→UIまでの最短ルートと、毎日更新へ繋げるコツ。" />
+    <meta property="og:url" content="https://example.com/blog/2025-11-10-portfolio-setup.html" />
+    <meta property="og:image" content="https://example.com/assets/images/og.png" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+    <script defer src="/assets/js/main.js"></script>
+
+    <!-- 構造化データ（最低限） -->
+    <script type="application/ld+json">
+    {
+      "@context":"https://schema.org",
+      "@type":"BlogPosting",
+      "headline":"ポートフォリオ設計の初手",
+      "datePublished":"2025-11-10",
+      "dateModified":"2025-11-10",
+      "author":{"@type":"Person","name":"三島 啓聖"},
+      "mainEntityOfPage":{"@type":"WebPage","@id":"https://example.com/blog/2025-11-10-portfolio-setup.html"},
+      "publisher":{"@type":"Organization","name":"Mishi"}
+    }
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="logo" href="/">Mishi</a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+        <nav id="nav" class="nav-links" aria-label="Main navigation">
+          <a href="/blog/">Blog</a>
+          <a href="/works/">Works</a>
+          <a href="/about.html">About</a>
+          <a class="btn primary" href="/contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <article class="post">
+        <header class="section-header">
+          <p class="eyebrow">design ・ #workflow</p>
+          <h1>ポートフォリオ設計の初手</h1>
+          <p class="meta">2025-11-10</p>
+        </header>
+
+        <!-- ヒーロー画像があればここに -->
+        <div class="placeholder-photo" aria-hidden="true" style="min-height:260px">Hero Image</div>
+
+        <!-- 目次（任意） -->
+        <nav class="card" aria-label="Table of contents" style="margin:16px 0">
+          <strong>目次</strong>
+          <ol>
+            <li><a href="#flow">最短フロー（60分）</a></li>
+            <li><a href="#wire">ワイヤーの型</a></li>
+            <li><a href="#daily">毎日更新へ繋げるコツ</a></li>
+          </ol>
+        </nav>
+
+        <section id="flow">
+          <h2>最短フロー（60分）</h2>
+          <p>Octopusでサイトマップ → Excalidrawでワイヤー → FigmaでUIトークン → 実装、の順で迷いを減らす。</p>
+          <ul>
+            <li>サイトマップ：/、/blog、/works、/about、/contact</li>
+            <li>ワイヤー：Hero / Highlights / Latest / About Teaser / CTA</li>
+            <li>UIトークン：タイポ（H1/H2/本文/メタ）、ボタン、カード、余白</li>
+          </ul>
+        </section>
+
+        <section id="wire">
+          <h2>ワイヤーの型</h2>
+          <p>見出しのサイズ差（H1=36, H2=26, 本文=16, メタ=12）と固定マージンでリズムを作る。カードは同一幅に揃え、CTAは1ページ1つを原則に。</p>
+        </section>
+
+        <section id="daily">
+          <h2>毎日更新へ繋げるコツ</h2>
+          <p><strong>最小更新</strong>を定義：UI 1要素／文章1段落／画像最適化1件。コミット規約（feat/docs/perf）で進捗を見える化する。</p>
+        </section>
+
+        <section aria-label="Share" style="margin-top:24px">
+          <a class="btn ghost" href="/blog/">← 一覧へ戻る</a>
+          <button class="btn small" id="shareBtn" style="margin-left:8px">この記事をシェア</button>
+        </section>
+
+        <hr style="border:0;border-top:1px solid var(--border);margin:24px 0" />
+
+        <nav class="split" aria-label="Prev/Next">
+          <a class="card" href="/blog/2025-11-05-case-study.html">
+            <strong>前の記事</strong>
+            <div>ケーススタディの書き方</div>
+          </a>
+          <a class="card" href="/blog/2025-11-08-form-ux.html">
+            <strong>次の記事</strong>
+            <div>問い合わせフォームUX</div>
+          </a>
+        </nav>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div><strong>Mishi</strong><br/><small>© 2025 Mishi.</small></div>
+        <nav aria-label="Footer">
+          <a href="/privacy.html">Privacy</a>
+          <a href="/sitemap.xml">Sitemap</a>
+        </nav>
+        <div class="social">
+          <a href="#" aria-label="X">X</a>
+          <a href="#" aria-label="GitHub">GitHub</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Web Share API（対応ブラウザのみ）
+      const shareBtn = document.getElementById('shareBtn');
+      if (shareBtn && navigator.share) {
+        shareBtn.addEventListener('click', () => {
+          navigator.share({
+            title: document.title,
+            text: 'ポートフォリオ設計の初手',
+            url: location.href
+          }).catch(()=>{});
+        });
+      }
+    </script>
+  </body>
+</html>

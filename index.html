@@ -1,13 +1,135 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>mypage</title>
-</head>
-<body>
-    <h1>test</h1>
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mishi Portfolio</title>
+    <meta name="description" content="ブログ・制作物・自己紹介・問い合わせを集約した個人サイト。" />
+    <link rel="canonical" href="https://example.com" />
+    <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mishi Portfolio" />
+    <meta property="og:description" content="ブログ・制作物・自己紹介・問い合わせを集約した個人サイト。" />
+    <meta property="og:url" content="https://example.com" />
+    <meta property="og:image" content="https://example.com/assets/images/og.png" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+    <script defer src="/assets/js/main.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="logo" href="/">Mishi</a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+        <nav id="nav" class="nav-links" aria-label="Main navigation">
+          <a href="/blog/">Blog</a>
+          <a href="/works/">Works</a>
+          <a href="/about.html">About</a>
+          <a class="btn primary" href="/contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
 
-    
-</body>
+    <main>
+      <section class="hero container">
+        <div class="hero-content">
+          <p class="eyebrow">Portfolio / Blog</p>
+          <h1>日々の学びと制作物を<br class="br-md"/>ひとつに</h1>
+          <p class="lead">ブログ、制作物、自己紹介、そしてすぐに相談できる問い合わせ導線をまとめました。</p>
+          <div class="actions">
+            <a class="btn primary" href="/contact.html">相談してみる</a>
+            <a class="btn ghost" href="/works/">制作物を見る</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="container">
+        <header class="section-header">
+          <p class="eyebrow">Highlights</p>
+          <h2>制作物ピックアップ</h2>
+        </header>
+        <div class="grid cards">
+          <article class="card">
+            <h3>ライブラリ管理システム</h3>
+            <p class="meta">JSP / Java / PostgreSQL</p>
+            <p>課題→アプローチ→成果を簡潔に。詳細ページへ。</p>
+            <a class="btn small" href="/works/">詳細</a>
+          </article>
+          <article class="card">
+            <h3>リンク集管理ポータル</h3>
+            <p class="meta">Intra-mart / JS / jQuery</p>
+            <p>社内ポータルの個人最適化。カテゴリ/並べ替え対応。</p>
+            <a class="btn small" href="/works/">詳細</a>
+          </article>
+          <article class="card">
+            <h3>カレンダー＋タスク管理</h3>
+            <p class="meta">HTML / CSS / JS</p>
+            <p>日付ごとに複数タスク、休日表示、ローカル保存対応。</p>
+            <a class="btn small" href="/works/">詳細</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="container">
+        <header class="section-header">
+          <p class="eyebrow">Latest</p>
+          <h2>最新のブログ</h2>
+        </header>
+        <div class="grid cards">
+          <article class="card">
+            <a href="/blog/">
+              <h3>ポートフォリオ設計の初手</h3>
+              <p class="meta">2025-11-10 ・ #design</p>
+              <p>情報設計→ワイヤー→UIの最短ルートと、毎日更新のコツ。</p>
+            </a>
+          </article>
+          <article class="card">
+            <a href="/blog/">
+              <h3>問い合わせフォームのUX</h3>
+              <p class="meta">2025-11-08 ・ #form</p>
+              <p>バリデーション、スパム対策、サンクスページの設計。</p>
+            </a>
+          </article>
+          <article class="card">
+            <a href="/blog/">
+              <h3>ケーススタディの書き方</h3>
+              <p class="meta">2025-11-05 ・ #works</p>
+              <p>課題→アプローチ→成果を短く、具体的に。</p>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="container about-teaser">
+        <div class="split">
+          <div>
+            <header class="section-header">
+              <p class="eyebrow">About</p>
+              <h2>三島 啓聖 / Mishi</h2>
+            </header>
+            <p>新卒SE。社内ポータル開発やWebユーティリティを制作中。毎日少しずつ学びを記録し、実装に反映しています。</p>
+            <a class="btn ghost" href="/about.html">もっと見る</a>
+          </div>
+          <div class="placeholder-photo" aria-hidden="true">Photo</div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <strong>Mishi</strong><br/>
+          <small>© 2025 Mishi. All rights reserved.</small>
+        </div>
+        <nav aria-label="Footer">
+          <a href="/privacy.html">Privacy</a>
+          <a href="/sitemap.xml">Sitemap</a>
+        </nav>
+        <div class="social">
+          <a href="#" aria-label="X">X</a>
+          <a href="#" aria-label="GitHub">GitHub</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>

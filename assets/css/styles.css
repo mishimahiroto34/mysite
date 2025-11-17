@@ -1,0 +1,159 @@
+/* ========== Design Tokens ========== */
+:root{
+  --bg: #0b0c10;
+  --panel:#14161a;
+  --text:#e8eaed;
+  --muted:#a1a7b3;
+  --brand:#6aa3ff;
+  --brand-ink:#0e2a52;
+  --border:#252a33;
+  --radius:12px;
+  --space:16px;
+  --max:1200px;
+  --shadow:0 6px 24px rgba(0,0,0,.2);
+  --font: system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";
+}
+
+/* ========== Base & Reset ========== */
+*,
+*::before,
+*::after { box-sizing:border-box; }
+html,body{ height:100%; }
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font:16px/1.6 var(--font);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+img{ max-width:100%; height:auto; display:block; }
+a{ color:var(--text); text-decoration:none; }
+a:hover{ filter:brightness(1.08); }
+:focus-visible{
+  outline:2px solid var(--brand);
+  outline-offset:2px;
+}
+::selection{ background:rgba(106,163,255,.25); }
+
+/* ========== Layout Helpers ========== */
+.container{ max-width:var(--max); margin:auto; padding:0 20px; }
+.br-md{ display:none; }
+@media(min-width:900px){ .br-md{ display:inline; } }
+
+/* ========== Header / Nav ========== */
+.site-header{
+  position:sticky; top:0; z-index:10;
+  background:rgba(11,12,16,.8);
+  backdrop-filter:saturate(180%) blur(8px);
+  border-bottom:1px solid var(--border);
+}
+.nav{ display:flex; align-items:center; gap:16px; min-height:64px; }
+.logo{ font-weight:700; font-size:20px; letter-spacing:.2px; }
+.nav-toggle{
+  margin-left:auto; background:transparent; color:var(--text);
+  border:1px solid var(--border); padding:8px 12px; border-radius:8px;
+}
+.nav-links{ display:none; gap:16px; }
+.nav-links a{ padding:8px 10px; border-radius:8px; }
+.nav-links .btn{ padding:8px 14px; }
+@media(min-width:900px){
+  .nav-toggle{ display:none; }
+  .nav-links{ display:flex; margin-left:auto; }
+}
+
+/* ========== Footer ========== */
+.site-footer{
+  border-top:1px solid var(--border);
+  margin-top:64px; padding:32px 0; background:var(--panel);
+}
+.footer-grid{ display:grid; gap:20px; grid-template-columns:1fr; align-items:start; }
+.footer-grid nav a{ display:inline-block; margin-right:12px; color:var(--muted); }
+@media(min-width:800px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr; } }
+
+/* ========== Typography ========== */
+.eyebrow{
+  color:var(--muted);
+  text-transform:uppercase;
+  letter-spacing:.08em;
+  font-size:12px;
+  margin:0 0 6px;
+}
+h1{ font-size:36px; line-height:1.2; margin:.2em 0 .4em; }
+h2{ font-size:26px; margin:0 0 .4em; }
+h3{ font-size:18px; margin:0 0 .2em; }
+.lead{ color:var(--muted); max-width:60ch; }
+
+/* ========== Hero ========== */
+.hero{ padding:64px 0; }
+.actions{ display:flex; gap:12px; margin-top:16px; }
+
+/* ========== Sections / Cards ========== */
+.section-header{ margin:32px 0 16px; }
+.grid.cards{ display:grid; gap:16px; grid-template-columns:1fr; }
+@media(min-width:700px){ .grid.cards{ grid-template-columns:repeat(3,1fr); } }
+.stack .card{ margin-bottom:16px; }
+
+.card{
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:16px;
+  box-shadow:var(--shadow);
+}
+.card .meta{ color:var(--muted); font-size:12px; margin:.25em 0 .5em; }
+
+/* ========== Split (Aboutなど) ========== */
+.split{ display:grid; gap:20px; grid-template-columns:1fr; }
+@media(min-width:900px){ .split{ grid-template-columns:1.2fr 1fr; } }
+.placeholder-photo{
+  background:linear-gradient(135deg,#222,#111);
+  border:1px dashed var(--border);
+  border-radius:var(--radius);
+  min-height:220px;
+  display:flex; align-items:center; justify-content:center;
+  color:var(--muted);
+}
+
+/* ========== Filters / Pagination ========== */
+.filters{
+  display:flex; gap:8px; flex-wrap:wrap; margin:8px 0 16px;
+}
+.filters input,
+.filters select{
+  background:#0f1115; border:1px solid var(--border);
+  color:var(--text); border-radius:8px; padding:8px 10px;
+}
+.pagination{ display:flex; gap:8px; justify-content:center; margin:24px 0; }
+.pagination a{
+  padding:6px 10px; border:1px solid var(--border);
+  border-radius:8px; color:var(--muted);
+}
+.pagination a.is-current{ color:var(--text); border-color:var(--brand); }
+
+/* ========== Contact Form ========== */
+.contact-form{ display:grid; gap:12px; max-width:720px; }
+.contact-form label{ display:grid; gap:6px; }
+.contact-form input,
+.contact-form textarea{
+  background:#0f1115; border:1px solid var(--border);
+  color:var(--text); border-radius:8px; padding:10px;
+}
+.contact-form .consent{ display:flex; align-items:center; gap:8px; }
+.help{ color:var(--muted); }
+
+/* ========== Buttons ========== */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center;
+  border-radius:10px; border:1px solid var(--border);
+  padding:10px 16px; transition:transform .03s ease;
+}
+.btn.small{ padding:8px 12px; font-size:14px; }
+.btn.primary{ background:var(--brand); color:var(--brand-ink); border-color:transparent; font-weight:700; }
+.btn.ghost{ background:transparent; color:var(--text); }
+.btn:active{ transform:translateY(1px); }
+
+/* ========== Media Prefs ========== */
+@media (prefers-reduced-motion: reduce){
+  * { transition:none !important; animation:none !important; }
+}

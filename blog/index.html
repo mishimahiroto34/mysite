@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mishi Blog</title>
+    <meta name="description" content="学びと制作プロセスを記録するブログ一覧。" />
+    <link rel="canonical" href="https://example.com/blog/" />
+    <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mishi Blog" />
+    <meta property="og:description" content="学びと制作プロセスを記録するブログ一覧。" />
+    <meta property="og:url" content="https://example.com/blog/" />
+    <meta property="og:image" content="https://example.com/assets/images/og.png" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+    <script defer src="/assets/js/main.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="logo" href="/">Mishi</a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+        <nav id="nav" class="nav-links" aria-label="Main navigation">
+          <a href="/blog/">Blog</a>
+          <a href="/works/">Works</a>
+          <a href="/about.html">About</a>
+          <a class="btn primary" href="/contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <header class="section-header">
+        <p class="eyebrow">Blog</p>
+        <h1>ブログ一覧</h1>
+      </header>
+
+      <!-- 検索/カテゴリ/タグ フィルタ：main.js の簡易フィルタが動く -->
+      <form class="filters" role="search">
+        <input type="search" placeholder="検索…" aria-label="検索" />
+        <select aria-label="カテゴリ">
+          <option>All</option><option>design</option><option>works</option><option>form</option>
+        </select>
+        <select aria-label="タグ">
+          <option>All</option><option>#ui</option><option>#performance</option><option>#workflow</option>
+        </select>
+      </form>
+
+      <div class="stack">
+        <article class="card">
+          <a href="/blog/2025-11-10-portfolio-setup.html">
+            <h2>ポートフォリオ設計の初手（情報設計→ワイヤー→UI）</h2>
+          </a>
+          <p class="meta">2025-11-10 ・ design ・ #workflow</p>
+          <p>最短でサイトを形にして毎日更新へ繋げるフローとチェックリスト。</p>
+        </article>
+
+        <article class="card">
+          <a href="/blog/2025-11-08-form-ux.html">
+            <h2>問い合わせフォームUX：バリデーションと安心設計</h2>
+          </a>
+          <p class="meta">2025-11-08 ・ form ・ #ui</p>
+          <p>必須項目の伝え方、サンクスページ、到達保証の考え方。</p>
+        </article>
+
+        <article class="card">
+          <a href="/blog/2025-11-05-case-study.html">
+            <h2>ケーススタディの書き方：課題→アプローチ→成果</h2>
+          </a>
+          <p class="meta">2025-11-05 ・ works ・ #performance</p>
+          <p>読まれる実績ページの型と、数値でのインパクト表現。</p>
+        </article>
+      </div>
+
+      <nav class="pagination" aria-label="Pagination">
+        <a href="#" aria-disabled="true">Prev</a>
+        <a class="is-current" href="#">1</a>
+        <a href="#">2</a>
+        <a href="#">Next</a>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div><strong>Mishi</strong><br/><small>© 2025 Mishi.</small></div>
+        <nav aria-label="Footer">
+          <a href="/privacy.html">Privacy</a>
+          <a href="/sitemap.xml">Sitemap</a>
+        </nav>
+        <div class="social">
+          <a href="#" aria-label="X">X</a>
+          <a href="#" aria-label="GitHub">GitHub</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
